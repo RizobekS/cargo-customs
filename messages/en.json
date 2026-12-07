@@ -1,0 +1,189 @@
+{
+  "metadata": {
+    "title": "CARGO-CUSTOMS — customs clearance in Uzbekistan",
+    "description": "Customs clearance, certification, logistics and foreign trade audit. A dedicated declarant and calculations from one hour."
+  },
+  "common": {
+    "brandTagline": "CUSTOMS REPRESENTATIVE",
+    "companyName": "CARGO-CUSTOMS",
+    "companyTagline": "CUSTOMS REPRESENTATIVE",
+    "phone": "+998 (88) 423-99-99",
+    "email": "info@cargo-customs.uz",
+    "address": "8G Little Ring Road, Yakkasaray District, Tashkent",
+    "site": "www.cargo-customs.uz",
+    "discuss": "Discuss your shipment",
+    "sendDocuments": "Send documents for an estimate",
+    "learnMore": "Learn more",
+    "close": "Close",
+    "loading": "Sending…",
+    "error": "We could not send your request. Check your connection and try again.",
+    "consent": "I consent to the processing of my personal data",
+    "skipContent": "Skip to content",
+    "dispatchPhone": "+998 (71) 123-45-67"
+  },
+  "header": {
+    "services": "Services",
+    "process": "Process",
+    "benefits": "Benefits",
+    "contacts": "Contacts",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Choose language",
+    "availability": "Customs broker available 24/7",
+    "utilityEmail": "INFO@CARGO-CUSTOMS.UZ"
+  },
+  "hero": {
+    "title": "A green corridor for your cargo",
+    "description": "End-to-end customs clearance and foreign trade optimisation. We take on 100% of the legal risk and bureaucracy, so your cleared cargo arrives at your warehouse.",
+    "secondary": "Full service package",
+    "stats": [
+      {"value": "24 hrs","label": "declaration release after the cargo reaches the bonded warehouse"},
+      {"value": "1 hr","label": "free HS code audit and duty calculation"},
+      {"value": "24/7","label": "a dedicated declarant for your product category"}
+    ],
+    "ticker": [
+      {"code": "8471","label": "electronics"},
+      {"code": "3004","label": "pharmaceuticals"},
+      {"code": "8703","label": "vehicles"},
+      {"code": "2710","label": "petroleum products"},
+      {"code": "3901","label": "polymers"},
+      {"code": "6109","label": "textiles"},
+      {"code": "8517","label": "communications"},
+      {"code": "0804","label": "fruit"},
+      {"code": "7208","label": "Rolled metal"},
+      {"code": "8429","label": "Construction equipment"}
+    ],
+    "titleLines": ["A green","corridor for","your cargo"]
+  },
+  "problem": {
+    "title": "One declaration error can mean a fine, delays, overpayment or confiscation",
+    "description": "Regulations are constantly changing. Any error in a commodity code or declared customs value can delay your shipment. We take that risk off your business.",
+    "leftTitle": "Handling it yourself",
+    "rightTitle": "With CARGO-CUSTOMS",
+    "rows": [
+      {"criterion": "Product classification","left": "Choosing a commodity code on your own risks additional duties","right": "Commodity codes chosen by a customs expert"},
+      {"criterion": "Customs value","left": "Risk of a customs valuation adjustment","right": "We defend every figure in your documents"},
+      {"criterion": "Inspections and disputes","left": "No representation or legal support","right": "We attend inspections and represent your interests"},
+      {"criterion": "Timelines","left": "Storage delays and missed delivery schedules","right": "Declaration release within 24 hours"},
+      {"criterion": "Responsibility","left": "Your company carries all legal risks","right": "We handle 100% of the legal risk and paperwork"}
+    ],
+    "criterionTitle": "Criterion"
+  },
+  "services": {
+    "title": "Four directions. One accountable partner.",
+    "description": "We cover every stage of your foreign trade operations, from reviewing the contract to cargo release. You can work with one team throughout.",
+    "items": [
+      {"number": "01","title": "Cargo customs declaration","description": "We prepare and file your declaration, from classifying goods to calculating duties.","tags": ["Commodity code selection","Goods declaration filing","Cargo declaration filing","Customs value calculation","Duty calculation"]},
+      {"number": "02","title": "Certification and permits","description": "We prepare the permits required to import or export your goods.","tags": ["Licence","Certificate","Permit"]},
+      {"number": "03","title": "Representation","description": "We attend inspections and protect your interests in customs disputes.","tags": ["Inspection support","Customs valuation defence","Disputes"]},
+      {"number": "04","title": "Foreign trade consulting and audit","description": "We review contracts and supply chains to reduce risks and costs.","tags": ["Contract review","Logistics optimisation","Risk reduction","Contract registration"]},
+      {"number": "05","title": "Logistics","description": "We organise delivery, choose efficient routes and oversee every stage so your cargo arrives reliably and on time.","tags": ["International freight","Delivery coordination","Route optimisation","Shipment support"]}
+    ]
+  },
+  "transports": {
+    "title": "Every route, one clearance standard",
+    "description": "We handle cargo across all modes of transport, from road border crossings to multimodal supply chains through transit countries.",
+    "items": [
+      {"title": "Road freight","description": "Clearance at road border crossings and customs posts.","label": "Road"},
+      {"title": "Rail freight","description": "Wagon and container shipments, including rail consignment notes.","label": "Rail"},
+      {"title": "Air freight","description": "Fast customs clearance for urgent and valuable airport shipments.","label": "Air"},
+      {"title": "Sea containers","description": "Delivery via transit ports with clearance in Uzbekistan.","label": "Multimodal"}
+    ]
+  },
+  "categories": {
+    "title": "From electronics to chemicals",
+    "description": "Your dedicated customs broker knows your product category, including its codes, required permits and typical risks.",
+    "items": ["Food products","Industrial equipment","Vehicles and spare parts","Construction materials and metal"]
+  },
+  "process": {
+    "title": "Provide the cargo details, invoice and packing list in any convenient format.",
+    "description": "Each step of our customs process has an owner, a deadline and a clear outcome for your business.",
+    "steps": [
+      {"number": "01","title": "Cargo information","time": "Start","description": "Provide the cargo details, invoice and packing list in any convenient format."},
+      {"number": "02","title": "Audit and estimate","time": "Up to 2 h","description": "We check commodity codes and calculate customs duties."},
+      {"number": "03","title": "Declaration preparation","time": null,"description": "We prepare the declaration and all required permits."},
+      {"number": "04","title": "Release","time": "Up to 24 h","description": "The declaration is released from the time the cargo arrives at the temporary storage facility."},
+      {"number": "05","title": "At your warehouse","time": "Finish","description": "You receive cleared cargo without delays."}
+    ],
+    "stepLabel": "Step {number}"
+  },
+  "geography": {
+    "title": "Uzbekistan at the centre of your supply chain",
+    "description": "We clear imports and exports on Uzbekistan’s main trade routes, accounting for documentation requirements in each country of origin.",
+    "center": "Uzbekistan",
+    "countries": ["China","Russia","Kazakhstan","Türkiye","European Union","UAE","South Korea","India"],
+    "destinations": ["Russia","Kazakhstan","S. Korea","China","India","UAE","Türkiye","EU"]
+  },
+  "benefits": {
+    "title": "We take care of your foreign trade operations",
+    "items": [
+      {"title": "Clearance speed","description": "Declaration release from 24 hours after arrival at the temporary storage facility, thanks to established customs procedures."},
+      {"title": "Financial protection","description": "We minimise the risk of customs valuation adjustments and defend every figure in your documents."},
+      {"title": "Dedicated declarant","description": "Your dedicated specialist is available 24/7 and knows your product category."},
+      {"title": "Hidden charges","description": "The contract sets a fixed service price, with no unexpected charges during clearance."}
+    ]
+  },
+  "calculation": {
+    "title": "Shipment estimate and audit from one hour",
+    "advantages": ["Verification of commodity codes","Accurate calculation of customs duties","Recommendations on the required documents"],
+    "formTitle": "Request an estimate",
+    "company": "Company",
+    "companyPlaceholder": "Your Company LLC",
+    "contactName": "Contact person",
+    "contactPlaceholder": "First and last name",
+    "phone": "Phone",
+    "phonePlaceholder": "(__) ___-__-__",
+    "email": "Email",
+    "emailPlaceholder": "name@company.uz",
+    "submit": "Request an estimate"
+  },
+  "contacts": {
+    "title": "Take the first step toward faster customs clearance today",
+    "addressLabel": "Office address",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "siteLabel": "Website",
+    "mapLabel": "CARGO-CUSTOMS, Tashkent",
+    "officeAddress": "Tashkent, Yakkasaray District,\n8G Malaya Koltsevaya Road",
+    "mapDistrict": "Tashkent, Yakkasaray District,",
+    "mapAddress": "8G Malaya Koltsevaya Road",
+    "mapStreet": "Nukus St."
+  },
+  "footer": {
+    "description": "Your trusted guide in international trade.",
+    "navigation": "Navigation",
+    "servicesTitle": "Services",
+    "contactsTitle": "Contacts",
+    "copyright": "© 2026 CARGO-CUSTOMS LLC. All rights reserved.",
+    "audit": "Commodity code audit",
+    "address": "Tashkent, Yakkasaray District,\n8G Malaya Koltsevaya Road",
+    "requisites": "TIN 123456789 · A/C 20208000000000000000 · Ipak Yuli Bank",
+    "services": ["Customs declarations","Certification and permits","Representation","Foreign trade consulting and audits"]
+  },
+  "discussModal": {
+    "title": "Discuss your shipment",
+    "description": "Leave your contact details. A dedicated declarant will call you to clarify the shipment details.",
+    "fullName": "Full name",
+    "fullNamePlaceholder": "John Smith",
+    "phone": "Phone",
+    "phonePlaceholder": "(__) ___-__-__",
+    "cancel": "Cancel",
+    "submit": "Send request",
+    "orCall": "Or call:",
+    "dialogLabel": "Shipment discussion form",
+    "phonePrefix": "+998"
+  },
+  "successModal": {
+    "title": "Request sent",
+    "description": "Thank you! A dedicated declarant will contact you shortly.",
+    "dialogLabel": "Request successfully sent"
+  },
+  "validation": {
+    "required": "This field is required",
+    "name": "Enter your full name",
+    "phone": "Enter a valid Uzbekistan phone number",
+    "email": "Enter a valid email address",
+    "consent": "Consent to data processing is required",
+    "tooLong": "This value is too long"
+  }
+}

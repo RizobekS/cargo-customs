@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 20 20">
+  <circle cx="10" cy="10" r="7.8" fill="#4a5335" stroke="#fff" stroke-width="1.3"/>
+  <circle cx="10" cy="10" r="3.8" fill="none" stroke="#cbd4ab" stroke-width=".9"/>
+  <circle cx="10" cy="10" r="1.6" fill="#fff"/>
+</svg>

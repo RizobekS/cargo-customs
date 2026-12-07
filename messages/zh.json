@@ -1,0 +1,189 @@
+{
+  "metadata": {
+    "title": "CARGO-CUSTOMS — 乌兹别克斯坦货物清关服务",
+    "description": "清关、认证、物流与外贸审计。专属报关员，最快一小时完成测算。"
+  },
+  "common": {
+    "brandTagline": "报关代理",
+    "companyName": "CARGO-CUSTOMS",
+    "companyTagline": "海关代理服务",
+    "phone": "+998 (88) 423-99-99",
+    "email": "info@cargo-customs.uz",
+    "address": "乌兹别克斯坦塔什干市雅卡萨赖区小环路8G号",
+    "site": "www.cargo-customs.uz",
+    "discuss": "咨询货运方案",
+    "sendDocuments": "提交文件获取报价",
+    "learnMore": "了解详情",
+    "close": "关闭",
+    "loading": "正在提交…",
+    "error": "提交失败。请检查网络连接后重试。",
+    "consent": "我同意处理我的个人信息",
+    "skipContent": "跳至主要内容",
+    "dispatchPhone": "+998 (71) 123-45-67"
+  },
+  "header": {
+    "services": "服务",
+    "process": "流程",
+    "benefits": "优势",
+    "contacts": "联系我们",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "language": "选择语言",
+    "availability": "报关员全天候在线",
+    "utilityEmail": "INFO@CARGO-CUSTOMS.UZ"
+  },
+  "hero": {
+    "title": "为您的货物开辟绿色通道",
+    "description": "提供一站式清关与外贸优化服务。我们承担全部法律风险与繁琐流程，让完成清关的货物直接抵达您的仓库。",
+    "secondary": "综合服务",
+    "stats": [
+      {"value": "24小时","label": "货物抵达海关监管仓后完成申报放行"},
+      {"value": "1小时","label": "免费审核HS编码并测算关税"},
+      {"value": "24/7","label": "针对您的商品类别配备专属报关员"}
+    ],
+    "ticker": [
+      {"code": "8471","label": "电子产品"},
+      {"code": "3004","label": "医药产品"},
+      {"code": "8703","label": "汽车"},
+      {"code": "2710","label": "石油产品"},
+      {"code": "3901","label": "聚合物"},
+      {"code": "6109","label": "纺织品"},
+      {"code": "8517","label": "通信设备"},
+      {"code": "0804","label": "水果"},
+      {"code": "7208","label": "轧制金属"},
+      {"code": "8429","label": "特种设备"}
+    ],
+    "titleLines": ["为您的","货物开辟","绿色通道"]
+  },
+  "problem": {
+    "title": "申报错误可能导致罚款、滞留、多缴税款甚至没收",
+    "description": "法规不断变化，商品编码或申报货值出现偏差都可能导致货物延误。我们为您的企业承担这项风险。",
+    "leftTitle": "自行办理",
+    "rightTitle": "选择CARGO-CUSTOMS",
+    "rows": [
+      {"criterion": "商品归类","left": "自行选定商品编码，可能被追缴税款","right": "由专业报关员选定商品编码"},
+      {"criterion": "海关估价","left": "存在海关审价调整风险","right": "我们核实并维护单据中的每项数据"},
+      {"criterion": "查验与争议","left": "缺少陪同和法律支持","right": "陪同查验并维护您的权益"},
+      {"criterion": "时效","left": "临时仓库积压，交付计划受影响","right": "24 小时内完成申报放行"},
+      {"criterion": "责任","left": "企业承担全部法律风险","right": "我们承担全部法律风险和手续"}
+    ],
+    "criterionTitle": "比较项目"
+  },
+  "services": {
+    "title": "四大方向，一位全程负责人。",
+    "description": "从审核合同到货物放行，我们负责外贸全流程，您只需与一个团队对接。",
+    "items": [
+      {"number": "01","title": "货物海关申报","description": "从商品归类到税费计算，完成申报资料的准备和提交。","tags": ["商品编码选定","提交货物报关单","提交货运报关单","海关估价","税费计算"]},
+      {"number": "02","title": "认证与许可","description": "办理产品进出口所需的许可文件。","tags": ["许可证","证书","许可文件"]},
+      {"number": "03","title": "利益代表","description": "陪同海关查验，并在发生争议时维护您的权益。","tags": ["陪同查验","海关审价申辩","争议处理"]},
+      {"number": "04","title": "外贸咨询与审计","description": "审核合同和物流链，降低风险与成本。","tags": ["合同分析","物流优化","风险控制","合同登记"]},
+      {"number": "05","title": "物流","description": "安排高效配送，优化路线并跟踪运输各环节，确保货物安全准时送达。","tags": ["国际运输","配送安排","路线优化","货运跟踪"]}
+    ]
+  },
+  "transports": {
+    "title": "无论何种路线，始终采用同一清关标准",
+    "description": "无论何种运输方式，我们都提供货运服务，覆盖公路口岸及途经转运国的多式联运。",
+    "items": [
+      {"title": "公路货运","description": "在公路口岸和海关监管点办理清关。","label": "公路"},
+      {"title": "铁路货运","description": "办理车皮与集装箱运输以及铁路运单。","label": "铁路"},
+      {"title": "航空货运","description": "机场加急处理紧急及贵重货物，缩短清关时间。","label": "航空"},
+      {"title": "海运集装箱","description": "途经转运国港口发运，在乌兹别克斯坦完成清关。","label": "多式联运"}
+    ]
+  },
+  "categories": {
+    "title": "从电子产品到化工品",
+    "description": "专属报关员熟悉您的产品类别、对应编码、许可文件和常见风险。",
+    "items": ["食品","工业设备","汽车与零部件","建材与金属"]
+  },
+  "process": {
+    "title": "您只需以任意方便的格式提供货物信息、发票和装箱单。",
+    "description": "每个海关环节都有负责人、明确时限，并为您的企业提供清晰的结果。",
+    "steps": [
+      {"number": "01","title": "货物信息","time": "开始","description": "您可按方便的格式提供货物信息、发票及装箱单。"},
+      {"number": "02","title": "审核与测算","time": "最多 2 小时","description": "核对商品编码并计算关税。"},
+      {"number": "03","title": "准备申报","time": null,"description": "准备报关单和成套许可文件。"},
+      {"number": "04","title": "海关放行","time": "最多 24 小时","description": "货物到达临时仓库后办理申报放行。"},
+      {"number": "05","title": "送达仓库","time": "完成","description": "货物顺利清关，无需等待。"}
+    ],
+    "stepLabel": "第 {number} 步"
+  },
+  "geography": {
+    "title": "乌兹别克斯坦位于您的供应链中心",
+    "description": "我们办理乌兹别克斯坦主要贸易线路的进出口清关，并考虑各原产国的单据要求。",
+    "center": "乌兹别克斯坦",
+    "countries": ["中国","俄罗斯","哈萨克斯坦","土耳其","欧盟","阿联酋","韩国","印度"],
+    "destinations": ["俄罗斯","哈萨克斯坦","韩国","中国","印度","阿联酋","土耳其","欧盟"]
+  },
+  "benefits": {
+    "title": "您的外贸事务由我们全程负责",
+    "items": [
+      {"title": "清关速度","description": "依托成熟的海关流程，货物抵达临时仓库后最快 24 小时完成申报放行。"},
+      {"title": "财务保障","description": "降低海关估价调整风险，核实并维护单据中的每项数据。"},
+      {"title": "专属报关员","description": "熟悉您的商品类别的专属人员全天候在线。"},
+      {"title": "隐藏费用","description": "合同中约定固定服务费，清关过程中无额外收费。"}
+    ]
+  },
+  "calculation": {
+    "title": "最快一小时完成供应测算与审核",
+    "advantages": ["核对商品归类及编码","精确计算关税","就所需单据提供建议"],
+    "formTitle": "申请测算",
+    "company": "公司",
+    "companyPlaceholder": "贵公司名称",
+    "contactName": "联系人",
+    "contactPlaceholder": "姓名",
+    "phone": "电话",
+    "phonePlaceholder": "(__) ___-__-__",
+    "email": "电子邮箱",
+    "emailPlaceholder": "name@company.uz",
+    "submit": "提交测算申请"
+  },
+  "contacts": {
+    "title": "今天就迈出高效清关的第一步",
+    "addressLabel": "办公地址",
+    "phoneLabel": "电话",
+    "emailLabel": "电子邮箱",
+    "siteLabel": "网站",
+    "mapLabel": "CARGO-CUSTOMS，塔什干",
+    "officeAddress": "塔什干市亚卡萨赖区，\n小环路 8G 号",
+    "mapDistrict": "塔什干市亚卡萨赖区，",
+    "mapAddress": "小环路 8G 号",
+    "mapStreet": "努库斯街"
+  },
+  "footer": {
+    "description": "您值得信赖的国际贸易伙伴。",
+    "navigation": "导航",
+    "servicesTitle": "服务",
+    "contactsTitle": "联系我们",
+    "copyright": "© 2026 CARGO-CUSTOMS 有限责任公司。保留所有权利。",
+    "audit": "商品编码审核",
+    "address": "塔什干市亚卡萨赖区，\n小环路 8G 号",
+    "requisites": "税号 123456789 · 账号 20208000000000000000 · Ipak Yuli 银行",
+    "services": ["海关申报","认证与许可","权益代理","外贸咨询与审核"]
+  },
+  "discussModal": {
+    "title": "咨询货运方案",
+    "description": "请留下联系方式，专属报关员将与您联系并确认货运详情。",
+    "fullName": "姓名",
+    "fullNamePlaceholder": "张先生",
+    "phone": "电话",
+    "phonePlaceholder": "(__) ___-__-__",
+    "cancel": "取消",
+    "submit": "提交申请",
+    "orCall": "或致电：",
+    "dialogLabel": "货运方案咨询表单",
+    "phonePrefix": "+998"
+  },
+  "successModal": {
+    "title": "申请已提交",
+    "description": "谢谢！专属报关员将尽快与您联系。",
+    "dialogLabel": "申请提交成功"
+  },
+  "validation": {
+    "required": "请填写此项",
+    "name": "请输入完整姓名",
+    "phone": "请输入有效的乌兹别克斯坦电话号码",
+    "email": "请输入有效的电子邮箱",
+    "consent": "请同意处理个人信息",
+    "tooLong": "输入内容过长"
+  }
+}

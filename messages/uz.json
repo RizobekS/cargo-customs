@@ -1,0 +1,189 @@
+{
+  "metadata": {
+    "title": "CARGO-CUSTOMS — O‘zbekistonda yuklarni bojxona rasmiylashtiruvi",
+    "description": "Bojxona rasmiylashtiruvi, sertifikatlash, logistika va TIF auditi. Shaxsiy deklarant va 1 soatdan boshlab hisob-kitob."
+  },
+  "common": {
+    "brandTagline": "BOJXONA VAKILI",
+    "companyName": "CARGO-CUSTOMS",
+    "companyTagline": "BOJXONA VAKILI",
+    "phone": "+998 (88) 423-99-99",
+    "email": "info@cargo-customs.uz",
+    "address": "Toshkent shahri, Yakkasaroy tumani, Kichik halqa yo‘li, 8G",
+    "site": "www.cargo-customs.uz",
+    "discuss": "Vazifani muhokama qilish",
+    "sendDocuments": "Hisoblash uchun hujjatlarni yuborish",
+    "learnMore": "Batafsil",
+    "close": "Yopish",
+    "loading": "Yuborilmoqda…",
+    "error": "So‘rov yuborilmadi. Internet aloqasini tekshirib, qayta urinib ko‘ring.",
+    "consent": "Shaxsiy ma’lumotlarim qayta ishlanishiga roziman",
+    "skipContent": "Asosiy mazmunga o‘tish",
+    "dispatchPhone": "+998 (71) 123-45-67"
+  },
+  "header": {
+    "services": "Xizmatlar",
+    "process": "Jarayon",
+    "benefits": "Afzalliklar",
+    "contacts": "Aloqa",
+    "openMenu": "Menyuni ochish",
+    "closeMenu": "Menyuni yopish",
+    "language": "Tilni tanlash",
+    "availability": "Deklarant 24/7 aloqada",
+    "utilityEmail": "INFO@CARGO-CUSTOMS.UZ"
+  },
+  "hero": {
+    "title": "Yukingiz uchun yashil yo‘lak",
+    "description": "Bojxona rasmiylashtiruvi va TIFni to‘liq optimallashtirish. Biz yuridik xavflar va byurokratiyaning 100 foizini o‘z zimmamizga olamiz — siz omboringizda bojxonadan o‘tgan yukni qabul qilasiz.",
+    "secondary": "Xizmatlar majmuasi",
+    "stats": [
+      {"value": "24 soat","label": "yuk bojxona omboriga kelganidan keyin deklaratsiyani chiqarish"},
+      {"value": "1 soat","label": "TIF TN kodlari va bojxona to‘lovlarining bepul auditi"},
+      {"value": "24/7","label": "tovar guruhingiz bo‘yicha shaxsiy deklarant"}
+    ],
+    "ticker": [
+      {"code": "8471","label": "elektronika"},
+      {"code": "3004","label": "farmatsevtika"},
+      {"code": "8703","label": "avtomobillar"},
+      {"code": "2710","label": "neft mahsulotlari"},
+      {"code": "3901","label": "polimerlar"},
+      {"code": "6109","label": "to‘qimachilik"},
+      {"code": "8517","label": "aloqa"},
+      {"code": "0804","label": "mevalar"},
+      {"code": "7208","label": "Prokat metall"},
+      {"code": "8429","label": "Maxsus texnika"}
+    ],
+    "titleLines": ["Yukingiz","uchun yashil","yo‘lak"]
+  },
+  "problem": {
+    "title": "Deklaratsiyadagi xato — jarima, kechikish, ortiqcha to‘lov va musodara xavfi",
+    "description": "Qonunchilik doimiy o‘zgaradi. TIF TN kodi yoki bojxona qiymatidagi har qanday xato yukni kechiktiradi. Bu xavfni biznesingizdan olamiz.",
+    "leftTitle": "Mustaqil rasmiylashtirish",
+    "rightTitle": "CARGO-CUSTOMS bilan",
+    "rows": [
+      {"criterion": "Tovar tasnifi","left": "TIF TN kodini mustaqil tanlash va qo‘shimcha to‘lovlar xavfi","right": "TIF TN kodlarini ekspert deklarant tanlaydi"},
+      {"criterion": "Bojxona qiymati","left": "Bojxona qiymatini tuzatish xavfi","right": "Hujjatlardagi har bir raqamni asoslaymiz"},
+      {"criterion": "Ko‘rik va nizolar","left": "Hamroh va huquqiy yordam yo‘q","right": "Ko‘rikda hamroh bo‘lamiz va manfaatlaringizni himoya qilamiz"},
+      {"criterion": "Muddatlar","left": "Vaqtincha saqlash omborida kechikish va yetkazish jadvalining buzilishi","right": "Deklaratsiyani 24 soat ichida chiqarish"},
+      {"criterion": "Javobgarlik","left": "Barcha huquqiy xavflar kompaniyangiz zimmasida","right": "Huquqiy xavflar va rasmiy ishlarning 100 foizi bizning zimmamizda"}
+    ],
+    "criterionTitle": "Mezon"
+  },
+  "services": {
+    "title": "To‘rt yo‘nalish. Bitta mas’ul hamkor.",
+    "description": "Tashqi iqtisodiy faoliyatning barcha bosqichlarini, shartnoma tahlilidan yuk chiqarilguniga qadar, olib boramiz. Bitta jamoa bilan ishlaysiz.",
+    "items": [
+      {"number": "01","title": "Yuk bojxona deklaratsiyasi","description": "Tovarni tasniflashdan to‘lovlarni hisoblashgacha deklaratsiyani to‘liq tayyorlab topshiramiz.","tags": ["TIF TN kodlarini tanlash","Tovar deklaratsiyasini topshirish","Yuk deklaratsiyasini topshirish","Bojxona qiymatini hisoblash","To‘lovlarni hisoblash"]},
+      {"number": "02","title": "Sertifikatlash va ruxsatnomalar","description": "Mahsulotlaringizni olib kirish va olib chiqish uchun zarur ruxsatnomalarni rasmiylashtiramiz.","tags": ["Litsenziya","Sertifikat","Ruxsatnoma"]},
+      {"number": "03","title": "Manfaatlarni vakillik qilish","description": "Ko‘rikda hamroh bo‘lamiz va bojxona organlari bilan nizolarda manfaatlaringizni himoya qilamiz.","tags": ["Ko‘rikda hamrohlik","Bojxona qiymatini himoya qilish","Nizolar"]},
+      {"number": "04","title": "TIF konsaltingi va auditi","description": "Xavf va xarajatlarni kamaytirish uchun shartnomalar va logistika zanjirlarini tahlil qilamiz.","tags": ["Shartnomalarni tahlil qilish","Logistikani optimallashtirish","Xavflarni kamaytirish","Shartnomalarni ro‘yxatdan o‘tkazish"]},
+      {"number": "05","title": "Logistika","description": "Samarali yetkazishni tashkil qilamiz, qulay yo‘nalish tanlaymiz va yuk o‘z vaqtida yetib borishi uchun har bir bosqichni nazorat qilamiz.","tags": ["Xalqaro tashuvlar","Yetkazishni tashkil qilish","Yo‘nalishlarni optimallashtirish","Yuklarni kuzatib borish"]}
+    ]
+  },
+  "transports": {
+    "title": "Har qanday yo‘nalish — yagona rasmiylashtirish standarti",
+    "description": "Avtomobil chegara punktlaridan tranzit mamlakatlar orqali multimodal logistika zanjirlarigacha yuklarni kuzatib boramiz.",
+    "items": [
+      {"title": "Avtomobil yuklari","description": "Avtomobil o‘tish joylari va bojxona postlarida rasmiylashtirish.","label": "Avto"},
+      {"title": "Temir yo‘l yuklari","description": "Vagon va konteyner jo‘natmalari, temir yo‘l yuk xatlari bilan ishlash.","label": "Temir yo‘l"},
+      {"title": "Havo yuklari","description": "Aeroportlar orqali shoshilinch va qimmatbaho yuklarni qisqa muddatda rasmiylashtirish.","label": "Avia"},
+      {"title": "Dengiz konteynerlari","description": "Tranzit mamlakatlar portlari orqali yetkazish va O‘zbekistonda rasmiylashtirish.","label": "Multimodal"}
+    ]
+  },
+  "categories": {
+    "title": "Elektronikadan kimyogacha",
+    "description": "Biriktirilgan deklarant tovar guruhingizning kodlari, ruxsatnomalari va odatiy xavflarini biladi.",
+    "items": ["Oziq-ovqat mahsulotlari","Sanoat uskunalari","Avtomobillar va ehtiyot qismlar","Qurilish materiallari va metall"]
+  },
+  "process": {
+    "title": "Yuk tavsifi, invoys va qadoqlash varag‘ini istalgan qulay formatda taqdim eting.",
+    "description": "Bojxona bilan ishlashning har bir bosqichida mas’ul shaxs, muddat va biznesingiz uchun aniq natija bor.",
+    "steps": [
+      {"number": "01","title": "Yuk haqida ma’lumot","time": "Start","description": "Yuk xususiyatlari, invoys va qadoqlash varag‘ini qulay formatda taqdim etasiz."},
+      {"number": "02","title": "Audit va hisob-kitob","time": "2 soatgacha","description": "TIF TN kodlarini tekshiramiz va bojxona to‘lovlarini hisoblaymiz."},
+      {"number": "03","title": "Deklaratsiyani tayyorlash","time": null,"description": "Deklaratsiya va ruxsatnomalar to‘plamini tayyorlaymiz."},
+      {"number": "04","title": "Chiqarish","time": "24 soatgacha","description": "Yuk vaqtincha saqlash omboriga kelganidan boshlab deklaratsiyani chiqaramiz."},
+      {"number": "05","title": "Omboringizda","time": "Yakun","description": "Rasmiylashtirilgan yukni kechikishlarsiz olasiz."}
+    ],
+    "stepLabel": "Bosqich {number}"
+  },
+  "geography": {
+    "title": "O‘zbekiston — ta’minot zanjiringiz markazida",
+    "description": "O‘zbekistonning asosiy savdo yo‘nalishlari bo‘yicha import va eksportni har bir kelib chiqish mamlakatidagi hujjat talablarini hisobga olib rasmiylashtiramiz.",
+    "center": "O‘zbekiston",
+    "countries": ["Xitoy","Rossiya","Qozog‘iston","Turkiya","Yevropa Ittifoqi","BAA","Janubiy Koreya","Hindiston"],
+    "destinations": ["Rossiya","Qozog‘iston","J. Koreya","Xitoy","Hindiston","BAA","Turkiya","YI"]
+  },
+  "benefits": {
+    "title": "Tashqi iqtisodiy faoliyatingizni o‘z zimmamizga olamiz",
+    "items": [
+      {"title": "Rasmiylashtirish tezligi","description": "Yo‘lga qo‘yilgan bojxona jarayonlari tufayli deklaratsiya yuk vaqtincha saqlash omboriga kelganidan boshlab 24 soatdan chiqariladi."},
+      {"title": "Moliyaviy himoya","description": "Bojxona qiymatini tuzatish xavfini kamaytiramiz va hujjatlardagi har bir raqamni asoslaymiz."},
+      {"title": "Shaxsiy deklarant","description": "Tovar guruhingizni biladigan biriktirilgan mutaxassis 24/7 aloqada."},
+      {"title": "Yashirin komissiya","description": "Xizmat narxi shartnomada belgilanadi, rasmiylashtirishda kutilmagan qo‘shimcha to‘lovlar yo‘q."}
+    ]
+  },
+  "calculation": {
+    "title": "Yetkazib berishni 1 soatdan boshlab hisoblash va audit qilish",
+    "advantages": ["Tovarlarning TIF TN tasnifini tekshirish","Bojxona to‘lovlarining aniq hisob-kitobi","Hujjatlar to‘plami bo‘yicha tavsiyalar"],
+    "formTitle": "Hisob-kitob uchun so‘rov",
+    "company": "Kompaniya",
+    "companyPlaceholder": "«Sizning kompaniyangiz» MChJ",
+    "contactName": "Aloqa shaxsi",
+    "contactPlaceholder": "Ism va familiya",
+    "phone": "Telefon",
+    "phonePlaceholder": "(__) ___-__-__",
+    "email": "Email",
+    "emailPlaceholder": "name@company.uz",
+    "submit": "Hisob-kitobni olish"
+  },
+  "contacts": {
+    "title": "Tez bojxona rasmiylashtiruviga bugunoq qadam qo‘ying",
+    "addressLabel": "Ofis manzili",
+    "phoneLabel": "Telefon",
+    "emailLabel": "Email",
+    "siteLabel": "Sayt",
+    "mapLabel": "CARGO-CUSTOMS, Toshkent",
+    "officeAddress": "Toshkent sh., Yakkasaroy tumani,\nKichik halqa yo‘li, 8G",
+    "mapDistrict": "Toshkent sh., Yakkasaroy tumani,",
+    "mapAddress": "Kichik halqa yo‘li, 8G",
+    "mapStreet": "Nukus ko‘chasi"
+  },
+  "footer": {
+    "description": "Xalqaro savdodagi ishonchli hamrohingiz.",
+    "navigation": "Navigatsiya",
+    "servicesTitle": "Xizmatlar",
+    "contactsTitle": "Aloqa",
+    "copyright": "© 2026 «CARGO-CUSTOMS» MChJ. Barcha huquqlar himoyalangan.",
+    "audit": "TIF TN auditi",
+    "address": "Toshkent sh., Yakkasaroy tumani,\nKichik halqa yo‘li, 8G",
+    "requisites": "STIR 123456789 · H/R 20208000000000000000 · «Ipak Yo‘li» AITB",
+    "services": ["Bojxona deklaratsiyasi","Sertifikatlash va ruxsatnomalar","Manfaatlarni himoya qilish","TIF konsaltingi va auditi"]
+  },
+  "discussModal": {
+    "title": "Vazifani muhokama qilish",
+    "description": "Aloqa ma’lumotlaringizni qoldiring — shaxsiy deklarant siz bilan bog‘lanib, yetkazib berish tafsilotlarini aniqlaydi.",
+    "fullName": "F.I.Sh.",
+    "fullNamePlaceholder": "Ali Valiyev",
+    "phone": "Telefon",
+    "phonePlaceholder": "(__) ___-__-__",
+    "cancel": "Bekor qilish",
+    "submit": "So‘rov yuborish",
+    "orCall": "Yoki qo‘ng‘iroq qiling:",
+    "dialogLabel": "Vazifani muhokama qilish shakli",
+    "phonePrefix": "+998"
+  },
+  "successModal": {
+    "title": "So‘rov yuborildi",
+    "description": "Rahmat! Shaxsiy deklarant tez orada siz bilan bog‘lanadi.",
+    "dialogLabel": "So‘rov muvaffaqiyatli yuborildi"
+  },
+  "validation": {
+    "required": "Maydonni to‘ldiring",
+    "name": "To‘liq ismingizni kiriting",
+    "phone": "To‘g‘ri O‘zbekiston telefon raqamini kiriting",
+    "email": "To‘g‘ri email kiriting",
+    "consent": "Ma’lumotlarni qayta ishlashga rozilik kerak",
+    "tooLong": "Qiymat juda uzun"
+  }
+}
