@@ -14,9 +14,9 @@ export default async function Page({params}: {params: Promise<{locale: string}>}
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
     name: 'CARGO-CUSTOMS',
-    url: 'https://www.cargo-customs.uz',
+    url: 'https://www.cargo-customs.com',
     telephone: '+998884239999',
-    email: 'info@cargo-customs.uz',
+    email: 'info@cargo-customs.com',
     address: {
       '@type': 'PostalAddress',
       streetAddress: t('common.address'),

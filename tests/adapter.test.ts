@@ -14,7 +14,7 @@ const lead: NotificationJob = {
   company: null,
   email: null,
   consent: true,
-  page_url: 'https://www.cargo-customs.uz/en',
+  page_url: 'https://www.cargo-customs.com/en',
   utm: {utm_source: 'test'}
 };
 
@@ -33,7 +33,7 @@ describe('lead webhook adapter', () => {
     expect(request[0]).toBe('https://example.test/lead');
     expect(JSON.parse(String(request[1]?.body))).toEqual({
       source: 'modal', locale: 'en', phone: '+998901234567', fullName: 'John Smith', consent: true,
-      pageUrl: 'https://www.cargo-customs.uz/en', utm: {utm_source: 'test'}
+      pageUrl: 'https://www.cargo-customs.com/en', utm: {utm_source: 'test'}
     });
   });
 });

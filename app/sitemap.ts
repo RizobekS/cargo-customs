@@ -2,7 +2,7 @@ import type {MetadataRoute} from 'next';
 import {routing} from '@/i18n/routing';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const origin = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.cargo-customs.uz';
+  const origin = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.cargo-customs.com';
   return routing.locales.map((locale) => ({
     url: `${origin}/${locale}`,
     lastModified: new Date(),

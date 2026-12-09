@@ -9,7 +9,7 @@ import {getMessages, getTranslations, setRequestLocale} from 'next-intl/server';
 import {notFound} from 'next/navigation';
 import {routing} from '@/i18n/routing';
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.cargo-customs.uz';
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.cargo-customs.com';
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({locale}));

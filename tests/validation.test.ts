@@ -5,7 +5,7 @@ const common = {
   locale: 'ru' as const,
   phone: '+998 90 123 45 67',
   consent: true,
-  pageUrl: 'https://www.cargo-customs.uz/ru',
+  pageUrl: 'https://www.cargo-customs.com/ru',
   website: ''
 };
 

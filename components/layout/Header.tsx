@@ -115,7 +115,7 @@ export function SiteFrame({locale, children}: {locale: Locale; children: ReactNo
               <span className="utility-address">{t('common.address')}</span>
               <div className="utility-links">
                 <a href="tel:+998884239999">{t('common.phone')}</a>
-                <a href="mailto:info@cargo-customs.uz">{t('header.utilityEmail')}</a>
+                <a href="mailto:info@cargo-customs.com">{t('header.utilityEmail')}</a>
                 <LanguageLinks locale={locale} />
               </div>
             </div>

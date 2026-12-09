@@ -15,8 +15,8 @@ export function Contacts() {
             <div className="contact-list">
               <div><span>{t('contacts.addressLabel')}</span><a href={mapUrl} target="_blank" rel="noreferrer">{t('contacts.officeAddress')}</a></div>
               <div><span>{t('contacts.phoneLabel')}</span><a href="tel:+998884239999">{t('common.phone')}</a></div>
-              <div><span>{t('contacts.emailLabel')}</span><a href="mailto:info@cargo-customs.uz">{t('common.email')}</a></div>
-              <div><span>{t('contacts.siteLabel')}</span><a href="https://www.cargo-customs.uz">{t('common.site')}</a></div>
+              <div><span>{t('contacts.emailLabel')}</span><a href="mailto:info@cargo-customs.com">{t('common.email')}</a></div>
+              <div><span>{t('contacts.siteLabel')}</span><a href="https://www.cargo-customs.com">{t('common.site')}</a></div>
             </div>
           </Reveal>
         </div>

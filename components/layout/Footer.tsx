@@ -28,7 +28,7 @@ export function Footer() {
         <div>
           <h2>{t('footer.contactsTitle')}</h2>
           <a href="tel:+998884239999">{t('common.phone')}</a>
-          <a href="mailto:info@cargo-customs.uz">{t('common.email')}</a>
+          <a href="mailto:info@cargo-customs.com">{t('common.email')}</a>
           <span>{t('footer.address')}</span>
         </div>
       </div>
