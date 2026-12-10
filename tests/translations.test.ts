@@ -40,8 +40,8 @@ describe('translation dictionaries', () => {
     ));
     expect([ru.calculation.company, ru.calculation.contactName, ru.calculation.phone, ru.calculation.email, ru.calculation.submit])
       .toEqual(byId('78:783', '78:786', '78:790', '78:793', 'I78:798;3:15'));
-    expect([ru.discussModal.fullName, ru.discussModal.phone, ru.discussModal.submit, ru.common.dispatchPhone])
-      .toEqual(byId('78:1725', '78:1730', 'I78:1743;3:15', '78:1746'));
+    expect([ru.discussModal.fullName, ru.discussModal.phone, ru.discussModal.submit])
+      .toEqual(byId('78:1725', '78:1730', 'I78:1743;3:15'));
     expect([ru.successModal.title, ru.successModal.description]).toEqual(byId('78:2604', '78:2605'));
   });
 });

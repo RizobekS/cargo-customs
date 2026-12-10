@@ -35,7 +35,6 @@ export function Footer() {
       <FigmaAsset name="footer-wordmark" className="footer__word" />
       <div className="shell footer__bottom">
         <span>{t('footer.copyright')}</span>
-        <span className="footer__requisites">{t('footer.requisites')}</span>
       </div>
     </footer>
   );

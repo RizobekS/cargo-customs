@@ -1668,19 +1668,9 @@ html[data-smooth-scroll] #smooth-wrapper {overflow: clip !important;}
 }
 
 .footer__bottom {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 16px;
   padding-top: 24px;
   border-top: 1px solid rgb(201 204 180 / 25%);
   font: 400 13px/15.73px var(--font-body);
-}
-
-.footer__requisites {
-  font: 400 11px/14.3px var(--font-mono);
-  letter-spacing: .06em;
-  overflow-wrap: anywhere;
 }
 
 /* Modals */
@@ -2076,7 +2066,6 @@ html[data-smooth-scroll] #smooth-wrapper {overflow: clip !important;}
   .footer__grid {grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 46px 26px; overflow-wrap: anywhere;}
   .footer__brand {grid-column: 1 / -1;}
   .footer__grid > div:last-child {display: flex; grid-column: 1 / -1;}
-  .footer__bottom {align-items: flex-start; flex-direction: column; gap: 8px;}
   .modal-overlay {align-items: start; padding: 16px;}
   .modal-card {margin-block: 16px; padding: 30px 22px;}
   .modal-card h2 {font-size: 1.7rem; line-height: 1.22;}

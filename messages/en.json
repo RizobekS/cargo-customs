@@ -18,8 +18,7 @@
     "loading": "Sending…",
     "error": "We could not send your request. Check your connection and try again.",
     "consent": "I consent to the processing of my personal data",
-    "skipContent": "Skip to content",
-    "dispatchPhone": "+998 (71) 123-45-67"
+    "skipContent": "Skip to content"
   },
   "header": {
     "services": "Services",
@@ -157,7 +156,6 @@
     "copyright": "© 2026 CARGO-CUSTOMS LLC. All rights reserved.",
     "audit": "Commodity code audit",
     "address": "Tashkent, Yakkasaray District,\n8G Malaya Koltsevaya Road",
-    "requisites": "TIN 123456789 · A/C 20208000000000000000 · Ipak Yuli Bank",
     "services": ["Customs declarations","Certification and permits","Representation","Foreign trade consulting and audits"]
   },
   "discussModal": {

@@ -63,7 +63,7 @@ function MainNavigation({locale, fixed = false, open, setOpen}: {
           </nav>
           <div className="nav-actions">
             <div className="nav-contact">
-              <a className="nav-phone" href="tel:+998711234567">{t('common.dispatchPhone')}</a>
+              <a className="nav-phone" href="tel:+998884239999">{t('common.phone')}</a>
               <span>{t('header.availability')}</span>
             </div>
             {fixed && <div className="fixed-languages"><LanguageLinks locale={locale} /></div>}

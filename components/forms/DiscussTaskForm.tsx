@@ -79,7 +79,7 @@ export function DiscussTaskForm({
           {isSubmitting ? t('common.loading') : t('discussModal.submit')}<ArrowIcon />
         </button>
       </div>
-      <p className="modal-form__phone">{t('discussModal.orCall')} <a href="tel:+998711234567">{t('common.dispatchPhone')}</a></p>
+      <p className="modal-form__phone">{t('discussModal.orCall')} <a href="tel:+998884239999">{t('common.phone')}</a></p>
     </form>
   );
 }

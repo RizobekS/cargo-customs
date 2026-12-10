@@ -18,8 +18,7 @@
     "loading": "Yuborilmoqda…",
     "error": "So‘rov yuborilmadi. Internet aloqasini tekshirib, qayta urinib ko‘ring.",
     "consent": "Shaxsiy ma’lumotlarim qayta ishlanishiga roziman",
-    "skipContent": "Asosiy mazmunga o‘tish",
-    "dispatchPhone": "+998 (71) 123-45-67"
+    "skipContent": "Asosiy mazmunga o‘tish"
   },
   "header": {
     "services": "Xizmatlar",
@@ -157,7 +156,6 @@
     "copyright": "© 2026 «CARGO-CUSTOMS» MChJ. Barcha huquqlar himoyalangan.",
     "audit": "TIF TN auditi",
     "address": "Toshkent sh., Yakkasaroy tumani,\nKichik halqa yo‘li, 8G",
-    "requisites": "STIR 123456789 · H/R 20208000000000000000 · «Ipak Yo‘li» AITB",
     "services": ["Bojxona deklaratsiyasi","Sertifikatlash va ruxsatnomalar","Manfaatlarni himoya qilish","TIF konsaltingi va auditi"]
   },
   "discussModal": {
